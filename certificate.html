@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Certificate</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      margin:0;
+      background:#eaf3ff;
+    }
+    .cert{
+      width: 800px;
+      margin: 60px auto;
+      background: white;
+      padding: 30px;
+      border: 6px solid #1e5aa8;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    h1{
+      color:#1e5aa8;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .name{
+      font-size: 30px;
+      font-weight: bold;
+      margin: 14px 0;
+      color:#0f3565;
+    }
+    .score{
+      font-size: 20px;
+      margin-top: 10px;
+    }
+    .small{
+      color:#444;
+      margin-top: 8px;
+    }
+    button{
+      margin-top: 18px;
+      background:#1e5aa8;
+      color:white;
+      border:none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor:pointer;
+      font-size: 15px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    button:hover{
+      background:#174a8a;
+      transform: scale(1.05);
+    }
+    a{
+      display:inline-block;
+      margin-left: 10px;
+      text-decoration:none;
+      background:#174a8a;
+      color:white;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    a:hover{
+      background:#0f3565;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="cert">
+    <h1>Certificate of Completion</h1>
+    <p>This is to certify that</p>
+    <div class="name" id="cName">Student</div>
+    <p>has successfully completed the</p>
+    <p><b>Web Essentials 101</b></p>
+    <div class="score">
+      With Percentage: <b><span id="cPercent">0</span>%</b>
+    </div>
+    <div class="small">
+      On the Date: <span id="cDate"></span>
+    </div>
+    <button onclick="window.print()">Print / Save as PDF</button>
+    <a href="quiz.html">Back to Quiz</a>
+  </div>
+  <script>
+    var name = sessionStorage.getItem("studentName");
+    var percent = sessionStorage.getItem("percent");
+    if(name) document.getElementById("cName").innerHTML = name;
+    if(percent) document.getElementById("cPercent").innerHTML = percent;
+    document.getElementById("cDate").innerHTML = new Date().toLocaleDateString();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Web Design – Internet Basics Quiz</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background:#f5f5f5;
+        margin:0;
+    }
+    header {
+        background:#023749;
+        color:white;
+        padding:20px;
+    }
+    main {
+        width:1000px;
+        margin:20px auto;
+        background:rgb(253, 251, 251);
+        padding:20px;
+        border-radius:8px;
+    }
+    fieldset {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        padding: 15px;
+    }
+    legend {
+        font-weight:bold;
+        padding:0 10px;
+    }
+    label {
+        display:block;
+        margin:6px 0;
+    }
+    button {
+        background:#023749;
+        color:white;
+        border: none;
+        padding: 10px 18px;
+        border-radius:6px;
+        cursor:pointer;
+        font-size:16px;
+    }
+    button:hover {
+        background:#035a75;
+    }
+    #result {
+        margin-top:15px;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>Web Design – Internet Basics Quiz</h1>
+    <p>Answer all questions. Each question has one correct answer.</p>
+</header>
+<main>
+<form id="quizForm" onsubmit="return checkQuiz()">
+    <fieldset>
+        <legend>Question 1</legend>
+        <p>The Internet is best described as:</p>
+        <label><input type="radio" name="q1" value="b"> A single website</label>
+        <label><input type="radio" name="q1" value="a"> A global system of interconnected computer networks</label>
+        <label><input type="radio" name="q1" value="c"> A computer software</label>
+        <label><input type="radio" name="q1" value="d"> A web browser</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 2</legend>
+        <p>An intranet is:</p>
+        <label><input type="radio" name="q2" value="b"> A public website</label>
+        <label><input type="radio" name="q2" value="c"> A search engine</label>
+        <label><input type="radio" name="q2" value="a"> A private network within an organization</label>
+        <label><input type="radio" name="q2" value="d"> A web server</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 3</legend>
+        <p>An extranet is:</p>
+        <label><input type="radio" name="q3" value="a"> Part of an intranet accessible to external users</label>
+        <label><input type="radio" name="q3" value="b"> A local computer network</label>
+        <label><input type="radio" name="q3" value="c"> A type of IP address</label>
+        <label><input type="radio" name="q3" value="d"> A browser plugin</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 4</legend>
+        <p>An IP address is used to:</p>
+        <label><input type="radio" name="q4" value="b"> Design web pages</label>
+        <label><input type="radio" name="q4" value="c"> Store website files</label>
+        <label><input type="radio" name="q4" value="d"> Display images</label>
+        <label><input type="radio" name="q4" value="a"> Identify a device on the Internet</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 5</legend>
+        <p>Which statement is correct?</p>
+        <label><input type="radio" name="q5" value="b"> IPv4 is 128-bit and IPv6 is 32-bit</label>
+        <label><input type="radio" name="q5" value="c"> Both are 16-bit</label>
+        <label><input type="radio" name="q5" value="a"> IPv4 is 32-bit and IPv6 is 128-bit</label>
+        <label><input type="radio" name="q5" value="d"> IP addresses are physical addresses</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 6</legend>
+        <p>A Web Site is:</p>
+        <label><input type="radio" name="q6" value="a"> A collection of interlinked web pages</label>
+        <label><input type="radio" name="q6" value="b"> The same as the Internet</label>
+        <label><input type="radio" name="q6" value="c"> A web server</label>
+        <label><input type="radio" name="q6" value="d"> A programming language</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 7</legend>
+        <p>The main difference between Internet and WWW is:</p>
+        <label><input type="radio" name="q7" value="b"> WWW is bigger than Internet</label>
+        <label><input type="radio" name="q7" value="a"> Internet is infrastructure; WWW is a service on it</label>
+        <label><input type="radio" name="q7" value="c"> Both mean the same</label>
+        <label><input type="radio" name="q7" value="d"> Internet works without networks</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 8</legend>
+        <p>A static web page:</p>
+        <label><input type="radio" name="q8" value="a"> Displays the same content for every user</label>
+        <label><input type="radio" name="q8" value="b"> Changes content automatically</label>
+        <label><input type="radio" name="q8" value="c"> Requires a database</label>
+        <label><input type="radio" name="q8" value="d"> Cannot contain HTML</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 9</legend>
+        <p>A URL is used to:</p>
+        <label><input type="radio" name="q9" value="b"> Identify hardware devices</label>
+        <label><input type="radio" name="q9" value="c"> Store cookies</label>
+        <label><input type="radio" name="q9" value="d"> Write HTML code</label>
+        <label><input type="radio" name="q9" value="a"> Address a document on the Web</label>
+    </fieldset>
+    <fieldset>
+        <legend>Question 10</legend>
+        <p>DNS is called the phonebook of the Internet because it:</p>
+        <label><input type="radio" name="q10" value="b"> Stores web pages</label>
+        <label><input type="radio" name="q10" value="c"> Designs websites</label>
+        <label><input type="radio" name="q10" value="a"> Converts domain names to IP addresses</label>
+        <label><input type="radio" name="q10" value="d"> Hosts web servers</label>
+    </fieldset>
+    <button type="submit">Submit Quiz</button>
+    <p id="result"></p>
+    <div id="cert"></div>
+    <a></a>
+</form>
+</main>
+<script>
+    var correctAnswers = ["a","a","a","a","a","a","a","a","a","a"];
+    var f = document.getElementsByTagName("fieldset");
+    function checkQuiz() {
+        //e.preventDefault(); 
+        let score = 0;
+        let attempted = 0;
+        for (let k = 0; k < f.length; k++) {
+            f[k].style.borderColor="#ccc";
+            f[k].style.borderStyle="solid";
+        }
+        for (let i=1;i<=10;i++) {
+            var selected = document.querySelector("input[name='q" + i + "']:checked");
+            if (selected) {
+                attempted++;
+                if (selected.value===correctAnswers[i-1]) {
+                    score++;
+                }
+            } else {
+                f[i-1].style.borderColor="red";
+                f[i-1].style.borderStyle="dashed";
+            }
+        }
+        if (attempted < 10) {
+            document.getElementById("result").textContent ="Please answer all questions before submitting.";
+            return false; 
+        }
+        document.getElementById("result").textContent ="Your Score: "+score+" / 10";
+        if (score>=4){
+            var total = 10;
+            var percentage=Math.round((score/total)*100);
+            var certificateHTML = `
+            <!DOCTYPE html>
+            <html>
+            <head>
+            <title>Olympiad Certificate</title>
+            <style>
+                body {
+                    font-family: "Times New Roman", serif;
+                    background: #f4f6f8;
+                    margin: 0;
+                    padding: 0;
+                }
+                .certificate {
+                    width: 800px;
+                    margin: 60px auto;
+                    background: white;
+                    padding: 40px;
+                    text-align: center;
+                    border: 8px solid #023749;
+                }
+                h1 {
+                    font-size: 36px;
+                    color: #023749;
+                    margin-bottom: 10px;
+                }
+                h2 {
+                    font-size: 22px;
+                    margin: 10px 0;
+                }
+                .percent {
+                    font-size: 48px;
+                    font-weight: bold;
+                    color: #000;
+                    margin: 20px 0;
+                }
+                .footer {
+                    margin-top: 40px;
+                    font-size: 14px;
+                }
+            </style>
+            </head>
+
+            <body>
+
+            <div class="certificate">
+                <h1>Certificate of Achievement</h1>
+                <h2>This is to certify that the participant has</h2>
+                <h2><b>successfully passed the Olympiad</b></h2>
+                <p>with a score of</p>
+                <div class="percent">${percentage}%</div>
+                <p>in the Internet Basics Olympiad</p>
+                <div class="footer">
+                    Date: ${new Date().toLocaleDateString()} <br>
+                    Web Design Olympiad Committee
+                </div>
+            </div>   
+            <script>
+                var percent=score
+        </body>
+    </html>`; 
+        }
+        return false;
+    }
+        
+</script>
+
+</body>
+</html>

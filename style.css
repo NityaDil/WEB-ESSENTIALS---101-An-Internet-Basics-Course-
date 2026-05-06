@@ -1,0 +1,39 @@
+/* ===== NAV BAR ===== */
+
+.topbar{
+  background: #0f3565;        /* darker blue than rest of site */
+  color: white;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand{
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* nav links look like buttons */
+.nav a{
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+  padding: 8px 14px;
+  background: #174a8a;        /* lighter than navbar bg */
+  border-radius: 10px;
+  display: inline-block;
+  transition: transform 0.2s ease, background 0.2s ease;
+  font-size: 15px;
+}
+
+/* hover effect */
+.nav a:hover{
+  background: #1e5aa8;
+  transform: scale(1.1);
+}
+
+/* active page */
+.nav a.active{
+  background: #1e5aa8;
+}
