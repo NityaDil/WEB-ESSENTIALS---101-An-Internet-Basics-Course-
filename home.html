@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home - Web Essentials 101 Course</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      margin:0;
+      background:#eaf3ff;
+    }
+    .page{
+      width: 1000px;
+      margin: 40px auto;
+    }
+    h2{
+      color:#1e5aa8;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    p{
+      color:#333;
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 6px 0;
+    }
+    ul{
+      margin-top: 10px;
+      padding-left: 20px;
+      color:#222;
+      font-size: 16px;
+    }
+    li{
+      margin: 8px 0;
+    }
+    .start-text{
+      margin-top: 18px;
+      font-size: 17px;
+      font-weight: bold;
+      color:#174a8a;
+    }
+
+    .homebtn{
+      display:inline-block;
+      text-decoration:none;
+      background:#1e5aa8;
+      color:white;
+      padding: 12px 18px;
+      border-radius: 8px;
+      margin-right: 12px;
+      transition: transform 0.2s ease, background 0.2s ease;
+      font-size: 15px;
+    }
+
+    .homebtn:hover{
+      background:#174a8a;
+      transform: scale(1.05);
+    }
+
+    .logout-btn{
+      margin-top: 30px;
+    }
+    .topbar{
+    background: #0f3565 ;
+    color: white ;
+    padding: 14px 22px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+
+    .nav a{
+    color:white;
+    text-decoration: none;
+    background: #174a8a ;
+    border-radius: 10px ;
+    padding: 8px 14px ;
+    display: inline-block ;
+    transition: transform 0.2s ease, background 0.2s ease ;
+    margin:5px;
+    }
+
+    .nav a:hover{
+    background: #1e5aa8 ;
+    transform: scale(1.1) ;
+    }
+
+    .nav a.active{
+    background: #1e5aa8 ;
+    }
+  </style>
+</head>
+
+<body onload="protectPages(); showWelcome();">
+  <header class="topbar">
+    <div class="brand">Internet Web Course</div>
+    <nav class="nav">
+      <a href="home.html" class="active">Home</a>
+      <a href="study.html">Study Material</a>
+    </nav>
+  </header>
+  <main class="page">
+    <h2 id="welcomeText">Welcome!</h2>
+    <p>
+      This mini course introduces you to the basics of Internet and Web Design.
+      You will first understand the concepts, then test yourself using a quiz.
+    </p>
+    <p><b>In this course, you will learn:</b></p>
+    <ul>
+      <li>How the Internet and World Wide Web work</li>
+      <li>Basic concepts like IP address, webpages, websites and HTML</li>
+    </ul>
+    <p class="start-text">
+      Let’s start learning step by step 
+    </p>
+      <a class="homebtn" href="study.html">Start Study Material</a>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
